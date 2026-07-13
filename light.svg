@@ -363,29 +363,29 @@
         <animate attributeName="width" values="0;0;4.3056;8.6111;12.9167;17.2222;21.5278;25.8333;30.1389;34.4444;38.75;43.0556;47.3611;51.6667;55.9722;60.2778;64.5833;68.8889;73.1944;77.5;81.8056;86.1111;90.4167;94.7222;99.0278;103.3333;107.6389;111.9444;116.25;120.5556;124.8611;129.1667;133.4722;137.7778;142.0833;146.3889;150.6944;155;159.3056;163.6111;167.9167;172.2222;176.5278;180.8333;185.1389;189.4444;193.75;198.0556;202.3611;206.6667;210.9722;215.2778;219.5833;223.8889;228.1944;232.5;236.8056;241.1111;245.4167;249.7222;254.0278;258.3333;262.6389;266.9444;271.25;275.5556;279.8611;284.1667;288.4722;292.7778;297.0833;301.3889;305.6944;310;310;310;0" keyTimes="0;0.2583;0.2586;0.2589;0.2591;0.2594;0.2596;0.2599;0.2601;0.2604;0.2607;0.2609;0.2612;0.2614;0.2617;0.262;0.2622;0.2625;0.2627;0.263;0.2633;0.2635;0.2638;0.264;0.2643;0.2646;0.2648;0.2651;0.2653;0.2656;0.2659;0.2661;0.2664;0.2666;0.2669;0.2671;0.2674;0.2677;0.2679;0.2682;0.2684;0.2687;0.269;0.2692;0.2695;0.2697;0.27;0.2703;0.2705;0.2708;0.271;0.2713;0.2716;0.2718;0.2721;0.2723;0.2726;0.2729;0.2731;0.2734;0.2736;0.2739;0.2741;0.2744;0.2747;0.2749;0.2752;0.2754;0.2757;0.276;0.2762;0.2765;0.2767;0.277;0.9;0.94;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
       </rect>
     </mask>
-    <mask id="roleMask0" maskUnits="userSpaceOnUse" x="526" y="183" width="330" height="28">
+    <mask id="roleMask0" maskUnits="userSpaceOnUse" x="526" y="183" width="590" height="28">
       <rect x="526" y="183" width="0" height="28" fill="#FFFFFF">
-        <animate attributeName="width" values="0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;211.85;223;234.15;245.3;256.45;256.45;0;0" keyTimes="0;0.0044;0.0088;0.0131;0.0175;0.0219;0.0263;0.0307;0.0351;0.0394;0.0438;0.0482;0.0526;0.057;0.0614;0.0657;0.0701;0.0745;0.0789;0.0833;0.0877;0.092;0.0964;0.1008;0.184;0.2;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;211.85;223;223;0;0" keyTimes="0;0.0045;0.009;0.0135;0.018;0.0225;0.027;0.0315;0.036;0.0405;0.045;0.0495;0.054;0.0585;0.063;0.0675;0.072;0.0765;0.081;0.0855;0.09;0.184;0.2;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
       </rect>
     </mask>
-    <mask id="roleMask1" maskUnits="userSpaceOnUse" x="526" y="183" width="330" height="28">
+    <mask id="roleMask1" maskUnits="userSpaceOnUse" x="526" y="183" width="590" height="28">
       <rect x="526" y="183" width="0" height="28" fill="#FFFFFF">
-        <animate attributeName="width" values="0;0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;211.85;223;223;0;0" keyTimes="0;0.2;0.2045;0.209;0.2135;0.218;0.2225;0.227;0.2315;0.236;0.2405;0.245;0.2495;0.254;0.2585;0.263;0.2675;0.272;0.2765;0.281;0.2855;0.29;0.384;0.4;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;211.85;223;234.15;245.3;256.45;267.6;278.75;289.9;301.05;301.05;0;0" keyTimes="0;0.2;0.204;0.208;0.212;0.216;0.22;0.224;0.228;0.232;0.236;0.24;0.244;0.248;0.252;0.256;0.26;0.264;0.268;0.272;0.276;0.28;0.284;0.288;0.292;0.296;0.3;0.304;0.308;0.384;0.4;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
       </rect>
     </mask>
-    <mask id="roleMask2" maskUnits="userSpaceOnUse" x="526" y="183" width="330" height="28">
+    <mask id="roleMask2" maskUnits="userSpaceOnUse" x="526" y="183" width="590" height="28">
       <rect x="526" y="183" width="0" height="28" fill="#FFFFFF">
-        <animate attributeName="width" values="0;0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;200.7;0;0" keyTimes="0;0.4;0.4046;0.4092;0.4138;0.4184;0.423;0.4276;0.4322;0.4368;0.4414;0.446;0.4506;0.4552;0.4598;0.4644;0.469;0.4736;0.4782;0.4828;0.584;0.6;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;211.85;223;234.15;245.3;256.45;267.6;278.75;289.9;301.05;312.2;323.35;334.5;345.65;345.65;0;0" keyTimes="0;0.4;0.4035;0.407;0.4105;0.4139;0.4174;0.4209;0.4244;0.4279;0.4314;0.4348;0.4383;0.4418;0.4453;0.4488;0.4523;0.4557;0.4592;0.4627;0.4662;0.4697;0.4732;0.4766;0.4801;0.4836;0.4871;0.4906;0.4941;0.4975;0.501;0.5045;0.508;0.584;0.6;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
       </rect>
     </mask>
-    <mask id="roleMask3" maskUnits="userSpaceOnUse" x="526" y="183" width="330" height="28">
+    <mask id="roleMask3" maskUnits="userSpaceOnUse" x="526" y="183" width="590" height="28">
       <rect x="526" y="183" width="0" height="28" fill="#FFFFFF">
-        <animate attributeName="width" values="0;0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;211.85;223;234.15;245.3;256.45;256.45;0;0" keyTimes="0;0.6;0.6044;0.6088;0.6131;0.6175;0.6219;0.6263;0.6307;0.6351;0.6394;0.6438;0.6482;0.6526;0.657;0.6614;0.6657;0.6701;0.6745;0.6789;0.6833;0.6877;0.692;0.6964;0.7008;0.784;0.8;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;211.85;223;234.15;245.3;256.45;267.6;278.75;289.9;301.05;312.2;312.2;0;0" keyTimes="0;0.6;0.6039;0.6077;0.6116;0.6154;0.6193;0.6231;0.627;0.6309;0.6347;0.6386;0.6424;0.6463;0.6501;0.654;0.6579;0.6617;0.6656;0.6694;0.6733;0.6771;0.681;0.6849;0.6887;0.6926;0.6964;0.7003;0.7041;0.708;0.784;0.8;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
       </rect>
     </mask>
-    <mask id="roleMask4" maskUnits="userSpaceOnUse" x="526" y="183" width="330" height="28">
+    <mask id="roleMask4" maskUnits="userSpaceOnUse" x="526" y="183" width="590" height="28">
       <rect x="526" y="183" width="0" height="28" fill="#FFFFFF">
-        <animate attributeName="width" values="0;0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;211.85;223;234.15;234.15;0" keyTimes="0;0.8;0.8045;0.8089;0.8134;0.8178;0.8223;0.8267;0.8312;0.8357;0.8401;0.8446;0.849;0.8535;0.8579;0.8624;0.8669;0.8713;0.8758;0.8802;0.8847;0.8891;0.8936;0.984;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;11.15;22.3;33.45;44.6;55.75;66.9;78.05;89.2;100.35;111.5;122.65;133.8;144.95;156.1;167.25;178.4;189.55;200.7;211.85;223;234.15;245.3;256.45;267.6;278.75;289.9;301.05;312.2;323.35;334.5;345.65;356.8;367.95;379.1;390.25;390.25;0" keyTimes="0;0.8;0.8031;0.8062;0.8093;0.8123;0.8154;0.8185;0.8216;0.8247;0.8278;0.8309;0.8339;0.837;0.8401;0.8432;0.8463;0.8494;0.8525;0.8555;0.8586;0.8617;0.8648;0.8679;0.871;0.8741;0.8771;0.8802;0.8833;0.8864;0.8895;0.8926;0.8957;0.8987;0.9018;0.9049;0.908;0.984;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
       </rect>
     </mask>
   </defs>
@@ -565,43 +565,43 @@
       <text x="500" y="137" fill="#475569" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" opacity="0">Hi 👋<animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="0.52s" fill="freeze"/></text>
       <text x="500" y="174" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="33" font-weight="760" letter-spacing="0" opacity="0">I'm Jay Froneman<animate attributeName="opacity" from="0" to="1" dur="0.52s" begin="0.78s" fill="freeze"/></text>
       <text x="500" y="204" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="700">›</text>
-      <text x="526" y="204" mask="url(#roleMask0)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">Senior Product Engineer</text>
-      <text x="526" y="204" mask="url(#roleMask1)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">Full Stack Developer</text>
-      <text x="526" y="204" mask="url(#roleMask2)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">AI Systems Builder</text>
-      <text x="526" y="204" mask="url(#roleMask3)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">Open Source Contributor</text>
-      <text x="526" y="204" mask="url(#roleMask4)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">Fintech Product Owner</text>
+      <text x="526" y="204" mask="url(#roleMask0)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">Full Stack Developer</text>
+      <text x="526" y="204" mask="url(#roleMask1)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">COO Caberg Asset Management</text>
+      <text x="526" y="204" mask="url(#roleMask2)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">AI Systems and Agentic Engineer</text>
+      <text x="526" y="204" mask="url(#roleMask3)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">Corporate Operations Manager</text>
+      <text x="526" y="204" mask="url(#roleMask4)" fill="url(#accentGradient)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="650">Licensed Financial Service Provider</text>
       <g opacity="0">
         <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.1832;0.2;1" dur="25s" repeatCount="indefinite"/>
         <rect x="526" y="187" width="2.5" height="20" rx="1.25" fill="url(#accentGradient)" filter="url(#cursorGlow)">
-          <animate attributeName="x" values="526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;737.85;749;760.15;771.3;782.45;782.45;526;526" keyTimes="0;0.0044;0.0088;0.0131;0.0175;0.0219;0.0263;0.0307;0.0351;0.0394;0.0438;0.0482;0.0526;0.057;0.0614;0.0657;0.0701;0.0745;0.0789;0.0833;0.0877;0.092;0.0964;0.1008;0.184;0.2;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+          <animate attributeName="x" values="526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;737.85;749;749;526;526" keyTimes="0;0.0045;0.009;0.0135;0.018;0.0225;0.027;0.0315;0.036;0.0405;0.045;0.0495;0.054;0.0585;0.063;0.0675;0.072;0.0765;0.081;0.0855;0.09;0.184;0.2;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.46;0.5;0.96;1" dur="0.86s" repeatCount="indefinite"/>
         </rect>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2;0.2008;0.3832;0.4;1" dur="25s" repeatCount="indefinite"/>
         <rect x="526" y="187" width="2.5" height="20" rx="1.25" fill="url(#accentGradient)" filter="url(#cursorGlow)">
-          <animate attributeName="x" values="526;526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;737.85;749;749;526;526" keyTimes="0;0.2;0.2045;0.209;0.2135;0.218;0.2225;0.227;0.2315;0.236;0.2405;0.245;0.2495;0.254;0.2585;0.263;0.2675;0.272;0.2765;0.281;0.2855;0.29;0.384;0.4;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+          <animate attributeName="x" values="526;526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;737.85;749;760.15;771.3;782.45;793.6;804.75;815.9;827.05;827.05;526;526" keyTimes="0;0.2;0.204;0.208;0.212;0.216;0.22;0.224;0.228;0.232;0.236;0.24;0.244;0.248;0.252;0.256;0.26;0.264;0.268;0.272;0.276;0.28;0.284;0.288;0.292;0.296;0.3;0.304;0.308;0.384;0.4;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.46;0.5;0.96;1" dur="0.86s" repeatCount="indefinite"/>
         </rect>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.4008;0.5832;0.6;1" dur="25s" repeatCount="indefinite"/>
         <rect x="526" y="187" width="2.5" height="20" rx="1.25" fill="url(#accentGradient)" filter="url(#cursorGlow)">
-          <animate attributeName="x" values="526;526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;726.7;526;526" keyTimes="0;0.4;0.4046;0.4092;0.4138;0.4184;0.423;0.4276;0.4322;0.4368;0.4414;0.446;0.4506;0.4552;0.4598;0.4644;0.469;0.4736;0.4782;0.4828;0.584;0.6;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+          <animate attributeName="x" values="526;526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;737.85;749;760.15;771.3;782.45;793.6;804.75;815.9;827.05;838.2;849.35;860.5;871.65;871.65;526;526" keyTimes="0;0.4;0.4035;0.407;0.4105;0.4139;0.4174;0.4209;0.4244;0.4279;0.4314;0.4348;0.4383;0.4418;0.4453;0.4488;0.4523;0.4557;0.4592;0.4627;0.4662;0.4697;0.4732;0.4766;0.4801;0.4836;0.4871;0.4906;0.4941;0.4975;0.501;0.5045;0.508;0.584;0.6;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.46;0.5;0.96;1" dur="0.86s" repeatCount="indefinite"/>
         </rect>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6;0.6008;0.7832;0.8;1" dur="25s" repeatCount="indefinite"/>
         <rect x="526" y="187" width="2.5" height="20" rx="1.25" fill="url(#accentGradient)" filter="url(#cursorGlow)">
-          <animate attributeName="x" values="526;526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;737.85;749;760.15;771.3;782.45;782.45;526;526" keyTimes="0;0.6;0.6044;0.6088;0.6131;0.6175;0.6219;0.6263;0.6307;0.6351;0.6394;0.6438;0.6482;0.6526;0.657;0.6614;0.6657;0.6701;0.6745;0.6789;0.6833;0.6877;0.692;0.6964;0.7008;0.784;0.8;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+          <animate attributeName="x" values="526;526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;737.85;749;760.15;771.3;782.45;793.6;804.75;815.9;827.05;838.2;838.2;526;526" keyTimes="0;0.6;0.6039;0.6077;0.6116;0.6154;0.6193;0.6231;0.627;0.6309;0.6347;0.6386;0.6424;0.6463;0.6501;0.654;0.6579;0.6617;0.6656;0.6694;0.6733;0.6771;0.681;0.6849;0.6887;0.6926;0.6964;0.7003;0.7041;0.708;0.784;0.8;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.46;0.5;0.96;1" dur="0.86s" repeatCount="indefinite"/>
         </rect>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.8;0.8008;0.9832;1" dur="25s" repeatCount="indefinite"/>
         <rect x="526" y="187" width="2.5" height="20" rx="1.25" fill="url(#accentGradient)" filter="url(#cursorGlow)">
-          <animate attributeName="x" values="526;526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;737.85;749;760.15;760.15;526" keyTimes="0;0.8;0.8045;0.8089;0.8134;0.8178;0.8223;0.8267;0.8312;0.8357;0.8401;0.8446;0.849;0.8535;0.8579;0.8624;0.8669;0.8713;0.8758;0.8802;0.8847;0.8891;0.8936;0.984;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
+          <animate attributeName="x" values="526;526;537.15;548.3;559.45;570.6;581.75;592.9;604.05;615.2;626.35;637.5;648.65;659.8;670.95;682.1;693.25;704.4;715.55;726.7;737.85;749;760.15;771.3;782.45;793.6;804.75;815.9;827.05;838.2;849.35;860.5;871.65;882.8;893.95;905.1;916.25;916.25;526" keyTimes="0;0.8;0.8031;0.8062;0.8093;0.8123;0.8154;0.8185;0.8216;0.8247;0.8278;0.8309;0.8339;0.837;0.8401;0.8432;0.8463;0.8494;0.8525;0.8555;0.8586;0.8617;0.8648;0.8679;0.871;0.8741;0.8771;0.8802;0.8833;0.8864;0.8895;0.8926;0.8957;0.8987;0.9018;0.9049;0.908;0.984;1" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.46;0.5;0.96;1" dur="0.86s" repeatCount="indefinite"/>
         </rect>
       </g>
@@ -614,7 +614,7 @@
           <animate attributeName="opacity" values="0.45;1;0.45" dur="3.0s" repeatCount="indefinite"/>
         </circle>
         <text x="516" y="246" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0">LOCATION</text>
-        <text x="652" y="246" fill="#1E293B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="540">Cape Town, South Africa</text>
+        <text x="652" y="246" fill="#1E293B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="540">Port Elizabeth, South Africa</text>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="1.62s" fill="freeze"/>
@@ -623,7 +623,7 @@
           <animate attributeName="opacity" values="0.45;1;0.45" dur="3.3s" repeatCount="indefinite"/>
         </circle>
         <text x="516" y="271" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0">EDUCATION</text>
-        <text x="652" y="271" fill="#1E293B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="540">Continuous, applied engineering</text>
+        <text x="652" y="271" fill="#1E293B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="540">BIT Software Development, NMU</text>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="1.82s" fill="freeze"/>
@@ -632,7 +632,7 @@
           <animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" repeatCount="indefinite"/>
         </circle>
         <text x="516" y="296" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0">CURRENT FOCUS</text>
-        <text x="652" y="296" fill="#1E293B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="540">AI systems / fintech infrastructure</text>
+        <text x="652" y="296" fill="#1E293B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="540">Hedge Fund COO, Developer</text>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="2.02s" fill="freeze"/>
@@ -641,7 +641,7 @@
           <animate attributeName="opacity" values="0.45;1;0.45" dur="3.9s" repeatCount="indefinite"/>
         </circle>
         <text x="516" y="321" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0">PORTFOLIO</text>
-        <text x="652" y="321" fill="#1E293B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="540">github.com/JarodFroneman</text>
+        <text x="652" y="321" fill="#1E293B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="540">cabergasset.com</text>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="2.22s" fill="freeze"/>
@@ -657,20 +657,20 @@
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="2.55s" fill="freeze"/>
         <text x="500" y="395" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">STACK / CAPABILITIES</text>
-        <text x="1122" y="395" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">11 MODULES</text>
+        <text x="1122" y="395" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">17 MODULES</text>
       </g>
       <g transform="translate(500 405)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="3.25s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="3.25s" fill="freeze"/>
-          <rect id="pill-react" x="0" y="0" width="68" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
+          <rect id="pill-react" x="0" y="0" width="70" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
             <animate attributeName="stroke-opacity" values="0.42;0.78;0.42" dur="2.8s" repeatCount="indefinite"/>
             <animate attributeName="x" from="0" to="-2" dur="0.16s" begin="mouseover" fill="freeze"/>
             <animate attributeName="x" from="-2" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
             <animate attributeName="y" from="0" to="-1" dur="0.16s" begin="mouseover" fill="freeze"/>
             <animate attributeName="y" from="-1" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
-            <animate attributeName="width" from="68" to="72" dur="0.16s" begin="mouseover" fill="freeze"/>
-            <animate attributeName="width" from="72" to="68" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="width" from="70" to="74" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="width" from="74" to="70" dur="0.16s" begin="mouseout" fill="freeze"/>
             <animate attributeName="height" from="30" to="32" dur="0.16s" begin="mouseover" fill="freeze"/>
             <animate attributeName="height" from="32" to="30" dur="0.16s" begin="mouseout" fill="freeze"/>
           </rect>
@@ -680,7 +680,7 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">React</text>
         </g>
       </g>
-      <g transform="translate(576 405)">
+      <g transform="translate(578 405)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="3.36s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="3.36s" fill="freeze"/>
@@ -701,7 +701,7 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">Next.js</text>
         </g>
       </g>
-      <g transform="translate(668 405)">
+      <g transform="translate(670 405)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="3.47s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="3.47s" fill="freeze"/>
@@ -722,7 +722,7 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">Node.js</text>
         </g>
       </g>
-      <g transform="translate(762 405)">
+      <g transform="translate(764 405)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="3.58s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="3.58s" fill="freeze"/>
@@ -743,7 +743,7 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">TypeScript</text>
         </g>
       </g>
-      <g transform="translate(874 405)">
+      <g transform="translate(876 405)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="3.69s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="3.69s" fill="freeze"/>
@@ -764,18 +764,18 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">Tailwind</text>
         </g>
       </g>
-      <g transform="translate(970 405)">
+      <g transform="translate(972 405)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="3.8s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="3.8s" fill="freeze"/>
-          <rect id="pill-python" x="0" y="0" width="76" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
+          <rect id="pill-python" x="0" y="0" width="78" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
             <animate attributeName="stroke-opacity" values="0.42;0.78;0.42" dur="3.17s" repeatCount="indefinite"/>
             <animate attributeName="x" from="0" to="-2" dur="0.16s" begin="mouseover" fill="freeze"/>
             <animate attributeName="x" from="-2" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
             <animate attributeName="y" from="0" to="-1" dur="0.16s" begin="mouseover" fill="freeze"/>
             <animate attributeName="y" from="-1" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
-            <animate attributeName="width" from="76" to="80" dur="0.16s" begin="mouseover" fill="freeze"/>
-            <animate attributeName="width" from="80" to="76" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="width" from="78" to="82" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="width" from="82" to="78" dur="0.16s" begin="mouseout" fill="freeze"/>
             <animate attributeName="height" from="30" to="32" dur="0.16s" begin="mouseover" fill="freeze"/>
             <animate attributeName="height" from="32" to="30" dur="0.16s" begin="mouseout" fill="freeze"/>
           </rect>
@@ -785,7 +785,7 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">Python</text>
         </g>
       </g>
-      <g transform="translate(500 443)">
+      <g transform="translate(500 439)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="3.91s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="3.91s" fill="freeze"/>
@@ -806,7 +806,7 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">Docker</text>
         </g>
       </g>
-      <g transform="translate(586 443)">
+      <g transform="translate(586 439)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="4.02s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="4.02s" fill="freeze"/>
@@ -827,7 +827,7 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">Postgres</text>
         </g>
       </g>
-      <g transform="translate(686 443)">
+      <g transform="translate(686 439)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="4.13s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="4.13s" fill="freeze"/>
@@ -848,7 +848,7 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">AWS</text>
         </g>
       </g>
-      <g transform="translate(759 443)">
+      <g transform="translate(759 439)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="4.24s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="4.24s" fill="freeze"/>
@@ -869,7 +869,7 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">Git</text>
         </g>
       </g>
-      <g transform="translate(825 443)">
+      <g transform="translate(825 439)">
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="4.35s" fill="freeze"/>
           <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="4.35s" fill="freeze"/>
@@ -890,8 +890,135 @@
           <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">Figma</text>
         </g>
       </g>
+      <g transform="translate(905 439)">
+        <g opacity="0">
+          <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="4.46s" fill="freeze"/>
+          <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="4.46s" fill="freeze"/>
+          <rect id="pill-c" x="0" y="0" width="62" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
+            <animate attributeName="stroke-opacity" values="0.42;0.78;0.42" dur="3.91s" repeatCount="indefinite"/>
+            <animate attributeName="x" from="0" to="-2" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="x" from="-2" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="y" from="0" to="-1" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="y" from="-1" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="width" from="62" to="66" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="width" from="66" to="62" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="height" from="30" to="32" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="height" from="32" to="30" dur="0.16s" begin="mouseout" fill="freeze"/>
+          </rect>
+          <circle cx="15" cy="15" r="3" fill="url(#accentGradient)" filter="url(#dotGlow)">
+            <animate attributeName="r" values="2.5;3.6;2.5" dur="3.91s" repeatCount="indefinite"/>
+          </circle>
+          <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">C++</text>
+        </g>
+      </g>
+      <g transform="translate(975 439)">
+        <g opacity="0">
+          <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="4.57s" fill="freeze"/>
+          <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="4.57s" fill="freeze"/>
+          <rect id="pill-mql" x="0" y="0" width="64" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
+            <animate attributeName="stroke-opacity" values="0.42;0.78;0.42" dur="2.8s" repeatCount="indefinite"/>
+            <animate attributeName="x" from="0" to="-2" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="x" from="-2" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="y" from="0" to="-1" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="y" from="-1" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="width" from="64" to="68" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="width" from="68" to="64" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="height" from="30" to="32" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="height" from="32" to="30" dur="0.16s" begin="mouseout" fill="freeze"/>
+          </rect>
+          <circle cx="15" cy="15" r="3" fill="url(#accentGradient)" filter="url(#dotGlow)">
+            <animate attributeName="r" values="2.5;3.6;2.5" dur="2.8s" repeatCount="indefinite"/>
+          </circle>
+          <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">MQL</text>
+        </g>
+      </g>
+      <g transform="translate(500 473)">
+        <g opacity="0">
+          <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="4.68s" fill="freeze"/>
+          <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="4.68s" fill="freeze"/>
+          <rect id="pill-pinescript" x="0" y="0" width="108" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
+            <animate attributeName="stroke-opacity" values="0.42;0.78;0.42" dur="3.17s" repeatCount="indefinite"/>
+            <animate attributeName="x" from="0" to="-2" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="x" from="-2" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="y" from="0" to="-1" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="y" from="-1" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="width" from="108" to="112" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="width" from="112" to="108" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="height" from="30" to="32" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="height" from="32" to="30" dur="0.16s" begin="mouseout" fill="freeze"/>
+          </rect>
+          <circle cx="15" cy="15" r="3" fill="url(#accentGradient)" filter="url(#dotGlow)">
+            <animate attributeName="r" values="2.5;3.6;2.5" dur="3.17s" repeatCount="indefinite"/>
+          </circle>
+          <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">Pine Script</text>
+        </g>
+      </g>
+      <g transform="translate(616 473)">
+        <g opacity="0">
+          <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="4.79s" fill="freeze"/>
+          <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="4.79s" fill="freeze"/>
+          <rect id="pill-aiemployeeagents" x="0" y="0" width="168" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
+            <animate attributeName="stroke-opacity" values="0.42;0.78;0.42" dur="3.54s" repeatCount="indefinite"/>
+            <animate attributeName="x" from="0" to="-2" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="x" from="-2" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="y" from="0" to="-1" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="y" from="-1" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="width" from="168" to="172" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="width" from="172" to="168" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="height" from="30" to="32" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="height" from="32" to="30" dur="0.16s" begin="mouseout" fill="freeze"/>
+          </rect>
+          <circle cx="15" cy="15" r="3" fill="url(#accentGradient)" filter="url(#dotGlow)">
+            <animate attributeName="r" values="2.5;3.6;2.5" dur="3.54s" repeatCount="indefinite"/>
+          </circle>
+          <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">AI Employee Agents</text>
+        </g>
+      </g>
+      <g transform="translate(792 473)">
+        <g opacity="0">
+          <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="4.9s" fill="freeze"/>
+          <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="4.9s" fill="freeze"/>
+          <rect id="pill-aiengineering" x="0" y="0" width="136" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
+            <animate attributeName="stroke-opacity" values="0.42;0.78;0.42" dur="3.91s" repeatCount="indefinite"/>
+            <animate attributeName="x" from="0" to="-2" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="x" from="-2" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="y" from="0" to="-1" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="y" from="-1" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="width" from="136" to="140" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="width" from="140" to="136" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="height" from="30" to="32" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="height" from="32" to="30" dur="0.16s" begin="mouseout" fill="freeze"/>
+          </rect>
+          <circle cx="15" cy="15" r="3" fill="url(#accentGradient)" filter="url(#dotGlow)">
+            <animate attributeName="r" values="2.5;3.6;2.5" dur="3.91s" repeatCount="indefinite"/>
+          </circle>
+          <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">AI Engineering</text>
+        </g>
+      </g>
+      <g transform="translate(936 473)">
+        <g opacity="0">
+          <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="5.01s" fill="freeze"/>
+          <animateTransform attributeName="transform" type="translate" from="0 7" to="0 0" dur="0.42s" begin="5.01s" fill="freeze"/>
+          <rect id="pill-sql" x="0" y="0" width="62" height="30" rx="8" fill="url(#pillGradient)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.52" filter="url(#pillGlow)">
+            <animate attributeName="stroke-opacity" values="0.42;0.78;0.42" dur="2.8s" repeatCount="indefinite"/>
+            <animate attributeName="x" from="0" to="-2" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="x" from="-2" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="y" from="0" to="-1" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="y" from="-1" to="0" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="width" from="62" to="66" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="width" from="66" to="62" dur="0.16s" begin="mouseout" fill="freeze"/>
+            <animate attributeName="height" from="30" to="32" dur="0.16s" begin="mouseover" fill="freeze"/>
+            <animate attributeName="height" from="32" to="30" dur="0.16s" begin="mouseout" fill="freeze"/>
+          </rect>
+          <circle cx="15" cy="15" r="3" fill="url(#accentGradient)" filter="url(#dotGlow)">
+            <animate attributeName="r" values="2.5;3.6;2.5" dur="2.8s" repeatCount="indefinite"/>
+          </circle>
+          <text x="26" y="19.5" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="650">SQL</text>
+        </g>
+      </g>
 
-      <line x1="500" y1="492" x2="1122" y2="492" stroke="#0F172A" stroke-opacity="0.10"/>
+      <line x1="500" y1="511" x2="1122" y2="511" stroke="#0F172A" stroke-opacity="0.10"/>
+      <a href="https://github.com/JarodFroneman" target="_blank" rel="noopener noreferrer" aria-label="GitHub" cursor="pointer">
       <g transform="translate(500 519)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="4.28s" fill="freeze"/>
         <g filter="url(#iconGlow)">
@@ -902,6 +1029,8 @@
         </g>
         <text x="38" y="18" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">GitHub</text>
       </g>
+      </a>
+      <a href="https://www.linkedin.com/in/jayfroneman/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" cursor="pointer">
       <g transform="translate(650 519)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="4.42s" fill="freeze"/>
         <g filter="url(#iconGlow)">
@@ -912,6 +1041,8 @@
         </g>
         <text x="38" y="18" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">LinkedIn</text>
       </g>
+      </a>
+      <a href="https://x.com/jarodfroneman" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter" cursor="pointer">
       <g transform="translate(808 519)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="4.56s" fill="freeze"/>
         <g filter="url(#iconGlow)">
@@ -922,6 +1053,8 @@
         </g>
         <text x="38" y="18" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">X / Twitter</text>
       </g>
+      </a>
+      <a href="https://cabergasset.com" target="_blank" rel="noopener noreferrer" aria-label="Portfolio" cursor="pointer">
       <g transform="translate(958 519)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="4.7s" fill="freeze"/>
         <g filter="url(#iconGlow)">
@@ -932,6 +1065,7 @@
         </g>
         <text x="38" y="18" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Portfolio</text>
       </g>
+      </a>
     </g>
   </g>
 

@@ -62,33 +62,39 @@ PORTRAIT_TONES = [
 ]
 
 ROLES = [
-    "Senior Product Engineer",
     "Full Stack Developer",
-    "AI Systems Builder",
-    "Open Source Contributor",
-    "Fintech Product Owner",
+    "COO Caberg Asset Management",
+    "AI Systems and Agentic Engineer",
+    "Corporate Operations Manager",
+    "Licensed Financial Service Provider",
 ]
 
 META = [
-    ("Location", "Cape Town, South Africa"),
-    ("Education", "Continuous, applied engineering"),
-    ("Current Focus", "AI systems / fintech infrastructure"),
-    ("Portfolio", "github.com/JarodFroneman"),
+    ("Location", "Port Elizabeth, South Africa"),
+    ("Education", "BIT Software Development, NMU"),
+    ("Current Focus", "Hedge Fund COO, Developer"),
+    ("Portfolio", "cabergasset.com"),
     ("Email", "jarodfroneman@gmail.com"),
 ]
 
 SKILLS = [
-    ("React", 68),
+    ("React", 70),
     ("Next.js", 84),
     ("Node.js", 86),
     ("TypeScript", 104),
     ("Tailwind", 88),
-    ("Python", 76),
+    ("Python", 78),
     ("Docker", 78),
     ("Postgres", 92),
     ("AWS", 65),
     ("Git", 58),
     ("Figma", 72),
+    ("C++", 62),
+    ("MQL", 64),
+    ("Pine Script", 108),
+    ("AI Employee Agents", 168),
+    ("AI Engineering", 136),
+    ("SQL", 62),
 ]
 
 PALETTES = {
@@ -250,7 +256,7 @@ def role_mask(index: int, phrase: str) -> tuple[str, str, str]:
         opacity_times = [0.0, slot_start / cycle, (slot_start + 0.02) / cycle, (slot_end - 0.42) / cycle, slot_end / cycle, 1.0]
         opacity_values = [0, 0, 1, 1, 0, 0]
 
-    mask = f'''    <mask id="roleMask{index}" maskUnits="userSpaceOnUse" x="526" y="183" width="330" height="28">
+    mask = f'''    <mask id="roleMask{index}" maskUnits="userSpaceOnUse" x="526" y="183" width="590" height="28">
       <rect x="526" y="183" width="0" height="28" fill="#FFFFFF">
         <animate attributeName="width" values="{';'.join(fmt(v) for v in values)}" keyTimes="{';'.join(fmt(t) for t in times)}" calcMode="discrete" dur="25s" repeatCount="indefinite"/>
       </rect>
@@ -295,7 +301,7 @@ def pill(label: str, width: int, x: int, y: int, index: int) -> str:
       </g>'''
 
 
-def social_icon(kind: str, label: str, x: int, delay: float) -> str:
+def social_icon(kind: str, label: str, href: str, x: int, delay: float) -> str:
     if kind == "github":
         icon = '''<path d="M12 2.4a9.6 9.6 0 0 0-3.04 18.7c.48.09.66-.2.66-.46v-1.69c-2.68.58-3.25-1.14-3.25-1.14-.44-1.12-1.08-1.42-1.08-1.42-.88-.6.07-.59.07-.59.97.07 1.49 1 1.49 1 .87 1.49 2.29 1.06 2.85.81.09-.63.34-1.06.62-1.3-2.14-.24-4.39-1.07-4.39-4.76 0-1.05.38-1.91 1-2.58-.1-.24-.43-1.22.09-2.54 0 0 .82-.26 2.64.98A9.2 9.2 0 0 1 12 7.08a9.2 9.2 0 0 1 2.4.32c1.83-1.24 2.64-.98 2.64-.98.52 1.32.19 2.3.09 2.54.63.67 1 1.53 1 2.58 0 3.7-2.26 4.51-4.41 4.75.35.3.65.88.65 1.78v2.57c0 .26.18.56.67.46A9.6 9.6 0 0 0 12 2.4Z" fill="none" stroke="url(#iconGradient)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>'''
     elif kind == "linkedin":
@@ -304,7 +310,8 @@ def social_icon(kind: str, label: str, x: int, delay: float) -> str:
         icon = '''<path d="m5 4 14 16M19 4 5 20" fill="none" stroke="url(#iconGradient)" stroke-width="1.7" stroke-linecap="round"/>'''
     else:
         icon = '''<circle cx="12" cy="12" r="9" fill="none" stroke="url(#iconGradient)" stroke-width="1.5"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3Z" fill="none" stroke="url(#iconGradient)" stroke-width="1.3"/>'''
-    return f'''      <g transform="translate({x} 519)" opacity="0">
+    return f'''      <a href="{escape(href)}" target="_blank" rel="noopener noreferrer" aria-label="{escape(label)}" cursor="pointer">
+      <g transform="translate({x} 519)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="{fmt(delay)}s" fill="freeze"/>
         <g filter="url(#iconGlow)">
           <circle cx="14" cy="14" r="14" fill="url(#iconTile)" stroke="url(#pillStroke)" stroke-width="1" stroke-opacity="0.46">
@@ -313,7 +320,8 @@ def social_icon(kind: str, label: str, x: int, delay: float) -> str:
           <g transform="translate(2 2)">{icon}</g>
         </g>
         <text x="38" y="18" fill="url(#skillTextGradient)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">{escape(label)}</text>
-      </g>'''
+      </g>
+      </a>'''
 
 
 def make_svg(theme: str) -> str:
@@ -372,21 +380,36 @@ def make_svg(theme: str) -> str:
         <text x="652" y="{y}" fill="{p['text_soft']}" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="540">{escape(value)}</text>
       </g>''')
 
+    skill_rows: list[list[tuple[str, int, int]]] = []
+    current_row: list[tuple[str, int, int]] = []
+    current_width = 0
+    for index, (label, width) in enumerate(SKILLS):
+        required_width = width + (8 if current_row else 0)
+        if current_row and current_width + required_width > 600:
+            skill_rows.append(current_row)
+            current_row = []
+            current_width = 0
+            required_width = width
+        current_row.append((label, width, index))
+        current_width += required_width
+    if current_row:
+        skill_rows.append(current_row)
+    if len(skill_rows) > 3:
+        raise ValueError("Capability pills exceed the three-row terminal layout")
+
     pill_markup = []
-    x = 500
-    for i, (label, width) in enumerate(SKILLS[:6]):
-        pill_markup.append(pill(label, width, x, 405, i))
-        x += width + 8
-    x = 500
-    for i, (label, width) in enumerate(SKILLS[6:], start=6):
-        pill_markup.append(pill(label, width, x, 443, i))
-        x += width + 8
+    for row_index, row in enumerate(skill_rows):
+        x = 500
+        y = 405 + row_index * 34
+        for label, width, index in row:
+            pill_markup.append(pill(label, width, x, y, index))
+            x += width + 8
 
     socials = [
-        social_icon("github", "GitHub", 500, 4.28),
-        social_icon("linkedin", "LinkedIn", 650, 4.42),
-        social_icon("x", "X / Twitter", 808, 4.56),
-        social_icon("globe", "Portfolio", 958, 4.70),
+        social_icon("github", "GitHub", "https://github.com/JarodFroneman", 500, 4.28),
+        social_icon("linkedin", "LinkedIn", "https://www.linkedin.com/in/jayfroneman/", 650, 4.42),
+        social_icon("x", "X / Twitter", "https://x.com/jarodfroneman", 808, 4.56),
+        social_icon("globe", "Portfolio", "https://cabergasset.com", 958, 4.70),
     ]
 
     svg = f'''<?xml version="1.0" encoding="UTF-8"?>
@@ -609,11 +632,11 @@ def make_svg(theme: str) -> str:
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.42s" begin="2.55s" fill="freeze"/>
         <text x="500" y="395" fill="{p['faint']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">STACK / CAPABILITIES</text>
-        <text x="1122" y="395" text-anchor="end" fill="{p['faint']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">11 MODULES</text>
+        <text x="1122" y="395" text-anchor="end" fill="{p['faint']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">{len(SKILLS)} MODULES</text>
       </g>
 {chr(10).join(pill_markup)}
 
-      <line x1="500" y1="492" x2="1122" y2="492" stroke="{p['border']}" stroke-opacity="{p['border_opacity']}"/>
+      <line x1="500" y1="511" x2="1122" y2="511" stroke="{p['border']}" stroke-opacity="{p['border_opacity']}"/>
 {chr(10).join(socials)}
     </g>
   </g>
